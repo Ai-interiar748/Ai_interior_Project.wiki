@@ -1,6 +1,7 @@
 # AI Interior Designer - Project Wiki
 
-![Project Banner](https://via.placeholder.com/1200x300/4A90E2/FFFFFF?text=AI+Interior+Designer)
+<img width="1024" height="1024" alt="Gemini_Generated_Image_dzvgybdzvgybdzvg" src="https://github.com/user-attachments/assets/cd38c7da-f572-4137-9540-f9be93266eb3" />
+
 
 ## 📋 Project Overview
 
