@@ -1,7 +1,5 @@
 # AI Interior Designer - Project Wiki
 
-<img width="1024" height="1024" alt="Gemini_Generated_Image_dzvgybdzvgybdzvg" src="https://github.com/user-attachments/assets/6bc61827-fb1d-40c3-a1dd-37a604b2248e" />
-
 
 ## 📋 Project Overview
 
