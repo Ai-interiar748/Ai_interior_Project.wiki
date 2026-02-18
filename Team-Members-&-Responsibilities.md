@@ -4,7 +4,7 @@
 
 ---
 
-## 1️⃣ Nirav Borda
+## 1️⃣ Purvam Patel
 **Role**: Product Owner + Project Manager
 
 ### Responsibilities
@@ -22,7 +22,7 @@
 
 ---
 
-## 2️⃣ Purvam Patel
+## 2️⃣ Prashant Mandaviya
 **Role**: Backend Developer + API Integration Engineer
 
 ### Responsibilities
@@ -40,7 +40,7 @@
 
 ---
 
-## 3️⃣ Prashant Mandaviya
+## 3️⃣ Nirav Borda
 **Role**: AI/ML Engineer + Model Optimization Specialist
 
 ### Responsibilities
@@ -80,9 +80,9 @@
 
 | Member | Primary Role | Secondary Role | Focus Area |
 |--------|-------------|----------------|------------|
-| Nirav Borda | Product Owner | Project Manager | Planning & Documentation |
-| Purvam Patel | Backend Developer | API Engineer | Flask + Integration |
-| Prashant Mandaviya | AI/ML Engineer | Model Optimization | Stable Diffusion + ControlNet |
+| Purvam Patel | Product Owner | Project Manager | Planning & Documentation |
+| Prashant Mandaviya | Backend Developer | API Engineer | Flask + Integration |
+| Nirav Borda | AI/ML Engineer | Model Optimization | Stable Diffusion + ControlNet |
 | Jenil Sanchapara | Frontend Developer | UI/UX Designer | Interface + Animations |
 
 ---
