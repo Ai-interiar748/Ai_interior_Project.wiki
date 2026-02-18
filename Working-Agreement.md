@@ -143,9 +143,9 @@ By participating in this project, all team members agree to follow these guideli
 
 | Name | Role | Signature | Date |
 |------|------|-----------|------|
-| Nirav Borda | Product Owner | ________ | ________ |
-| Purvam Patel | Backend Dev | ________ | ________ |
-| Prashant Mandaviya | AI/ML Engineer | ________ | ________ |
+| Purvam Patel | Product Owner | ________ | ________ |
+| Prashant Mandaviya| Backend Dev | ________ | ________ |
+| Nirav Borda | AI/ML Engineer | ________ | ________ |
 | Jenil Sanchapara | Frontend Dev | ________ | ________ |
 
 ---
