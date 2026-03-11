@@ -1,1 +1,1 @@
-/docs/sprint1-burndown.png
+<img width="1320" height="998" alt="image" src="https://github.com/user-attachments/assets/3f0a990f-6cc4-4f7e-86e7-2a648fc232ec" />
