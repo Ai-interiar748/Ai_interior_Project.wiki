@@ -22,10 +22,10 @@
 
 | Item | Link |
 |------|------|
-| Presentation Video | *(Upload to YouTube/Drive and paste link here)* |
-| Presentation Slides | *(Upload PDF/PPTX and paste link here)* |
+| Presentation Video |  |
+| Presentation Slides |  |
 | Prototype | https://ai-interior-designer-v2-m4z5.vercel.app |
-| Demo | *(Live demo video link)* |
+| Demo |  |
 
 **Covered:** Sprint 1 burndown, working prototype demo, Flask + Colab pipeline integration, basic React frontend, Sprint 2 planning.
 
@@ -35,9 +35,9 @@
 
 | Item | Link |
 |------|------|
-| Presentation Video | *(Upload to YouTube/Drive and paste link here)* |
-| Presentation Slides | *(Upload PDF/PPTX and paste link here)* |
-| Demo | *(Live demo video link)* |
+| Presentation Video |  |
+| Presentation Slides |  |
+| Demo |  |
 
 **Covered:** Sprint 2 burndown, compare slider, object detection pipeline, Firebase auto-connect, Sprint 3 planning.
 
@@ -47,7 +47,7 @@
 
 | Item | Link |
 |------|------|
-| Presentation Video | *(Upload to YouTube/Drive and paste link here)* |
+| Presentation Video |  |
 | Presentation Slides | [AI_Interior_Designer_Sprint3_Presentation.pptx](https://github.com/Ai-interiar748/Ai_interior_Project/blob/main/docs/AI_Interior_Designer_Sprint3_Presentation.pptx) |
 | MVP Demo | https://ai-interior-designer-v2-m4z5.vercel.app |
 
