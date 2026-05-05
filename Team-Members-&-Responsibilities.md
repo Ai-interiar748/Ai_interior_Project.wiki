@@ -10,7 +10,7 @@
 <table>
   <tr>
     <td align="center" width="200">
-      <img src="images/nirav_sq.jpeg" width="150" height="150" alt="Nirav Borda"/><br/>
+      <img src="images/nirav.jpeg" width="150" height="150" alt="Nirav Borda"/><br/>
       <strong>Nirav Borda</strong><br/>
       AI/ML Lead
     </td>
