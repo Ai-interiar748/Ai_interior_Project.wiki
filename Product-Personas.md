@@ -1,89 +1,114 @@
 # Product Personas
 
-> The AI Interior Designer has been designed with three primary user personas in mind. Each persona represents a real segment of users who will interact with the application.
+**Course:** CS 691 — Computer Science Capstone Project, Spring 2026  
+**Team:** Group 4 — AI Interior Designer v2
 
 ---
 
-## Persona 1 — Sarah, the Homeowner
+## Persona 1 — Sarah Mitchell, Homeowner
 
-![Persona - Sarah](https://via.placeholder.com/80x80/1a1a1a/gold?text=SH)
-
-| Attribute | Details |
-|---|---|
+| Attribute | Detail |
+|-----------|--------|
 | **Name** | Sarah Mitchell |
 | **Age** | 34 |
 | **Occupation** | Marketing Manager |
-| **Location** | New York, NY |
-| **Tech Comfort** | Moderate — comfortable with apps, not a developer |
+| **Location** | Suburban Boston, MA |
+| **Tech Comfort** | Moderate — uses apps daily, not a developer |
 
-**Background:**
-Sarah recently purchased a condo and wants to redecorate her living room before inviting family. She has ideas about the look she wants but finds it hard to visualize how different styles would look in her actual space. She doesn't want to hire an interior designer for what she considers a casual refresh.
+### Background
+Sarah recently moved into a new home and wants to redecorate her living room. She has a rough idea of the aesthetic she wants (clean and modern) but struggles to visualize how specific styles will look in her actual space. She has browsed Pinterest for hours but cannot translate those images to her own room.
 
-**Goals:**
-- See how different design styles would look in her existing room
-- Experiment with multiple aesthetics before committing to furniture purchases
-- Download redesign images to share with family or a contractor
+### Goals
+- Visualize multiple design styles in her actual room before spending money
+- Explore styles she would not normally consider (e.g., Japanese Zen)
+- Get a photorealistic preview she can show her partner to get buy-in
 
-**Frustrations:**
-- Traditional design tools are too complex
-- Online inspiration boards show other rooms, not hers
-- Interior designers are expensive for a small project
+### Pain Points
+- Professional designers charge $150–$300/hour — too expensive for one room
+- Generic apps show example rooms, not her specific space
+- She wants results in minutes, not days
 
-**How She Uses the App:**
-Sarah photographs her living room on her phone, uploads it to the app, and browses through 8 style previews. She uses the comparison modal to see before/after, zooms in to check furniture details, and downloads her favorite option.
+### How She Uses the App
+1. Photographs her living room on her iPhone
+2. Uploads to the app, selects "Modern Luxury" and "Scandinavian"
+3. Uses the compare slider to show her partner both options
+4. Downloads the result to share in the family group chat
+
+### Key Quote
+> "I just want to see what my room could look like without hiring someone or buying furniture I might return."
+
+### Features Influenced
+- Before/after compare slider, 8-style previews, Firebase auto-connect (no technical setup)
 
 ---
 
-## Persona 2 — David, the Interior Design Student
+## Persona 2 — David Osei, Design Student
 
-| Attribute | Details |
-|---|---|
+| Attribute | Detail |
+|-----------|--------|
 | **Name** | David Osei |
 | **Age** | 22 |
-| **Occupation** | Interior Design Student (Final Year) |
-| **Location** | Brooklyn, NY |
-| **Tech Comfort** | High — uses design software daily |
+| **Occupation** | Interior Design Student (3rd year) |
+| **Location** | New York, NY |
+| **Tech Comfort** | High — comfortable with design tools, some coding experience |
 
-**Background:**
-David studies interior design and is looking for rapid prototyping tools to help generate early-stage concepts for client presentations. He needs to show multiple style directions quickly without spending hours on manual renderings.
+### Background
+David is in his third year of an interior design program. He produces multiple concept presentations per semester and needs to generate ideas quickly before committing to detailed CAD work. He has used Stable Diffusion before but found it too complex for rapid client-ready visuals.
 
-**Goals:**
-- Generate fast concept-level renders for class projects
-- Explore AI-generated style options as a starting point for manual refinement
-- Demonstrate technical curiosity to professors and future employers
+### Goals
+- Rapidly prototype design concepts for class critiques and client presentations
+- Generate multiple style variations of the same room quickly
+- Demonstrate technical breadth to professors and potential employers
 
-**Frustrations:**
-- Rendering software is expensive and slow
-- It takes too long to create multiple concept directions
-- Clients and professors often want to see more options, faster
+### Pain Points
+- SketchUp and AutoCAD take hours to produce a single render
+- Free SD web UIs change room layout, making them unusable for real rooms
+- He needs 3+ style options per client and can't create each manually
 
-**How He Uses the App:**
-David uploads a photo of a room layout (sometimes from his own apartment as a test space), generates all 8 styles in one batch, and uses the full-size modal to evaluate which directions are worth pursuing. He then exports the images into his design portfolio as AI-assisted concept explorations.
+### How He Uses the App
+1. Takes a reference photo of a real room
+2. Generates 3–4 style variations using the custom prompt feature
+3. Exports and drops them into his presentation slides
+4. Uses the object editor to swap specific furniture pieces
+
+### Key Quote
+> "I can show a client three completely different directions in the same meeting. That used to take me a whole weekend."
+
+### Features Influenced
+- Custom prompt input, object editing pipeline, high-quality output
 
 ---
 
-## Persona 3 — Karen, the Real Estate Agent
+## Persona 3 — Karen Patel, Real Estate Agent
 
-| Attribute | Details |
-|---|---|
+| Attribute | Detail |
+|-----------|--------|
 | **Name** | Karen Patel |
 | **Age** | 41 |
 | **Occupation** | Real Estate Agent |
-| **Location** | New Jersey (tri-state area) |
-| **Tech Comfort** | Moderate — uses apps for business daily |
+| **Location** | Miami, FL |
+| **Tech Comfort** | Low-to-moderate — uses smartphone and email daily |
 
-**Background:**
-Karen sells residential properties and frequently works with vacant or dated homes that are difficult to sell due to poor aesthetics. She wants to show buyers what a room could look like with a modern refresh, without the cost of physical staging.
+### Background
+Karen lists 8–12 properties per month. Many are vacant or have outdated furniture that makes it hard for buyers to imagine living there. Traditional virtual staging costs $200–$400 per room and takes 2–3 business days. She needs a same-day alternative she can use herself.
 
-**Goals:**
-- Create virtual staging images for vacant properties
-- Present multiple redesign possibilities to prospective buyers during showings
-- Use AI-generated images in listing photos to attract more interest
+### Goals
+- Stage vacant rooms digitally before listing photos go live
+- Help buyers visualize potential in empty spaces
+- Reduce costs compared to traditional staging ($2,000–$5,000 per property)
 
-**Frustrations:**
-- Physical staging is expensive ($2,000–$5,000 per listing)
-- Existing virtual staging services are slow and require submitting requests to a team
-- Buyers need to see potential quickly, within a showing appointment
+### Pain Points
+- Traditional staging is slow (2–3 day turnaround)
+- She is not a designer and needs sensible defaults, not expert configuration
+- The Colab setup is too technical — she needs plug-and-play
 
-**How She Uses the App:**
-Karen photographs empty rooms during her property walkthrough, uploads them immediately, and generates redesigned versions on-site to show buyers on her tablet. She downloads the best results and adds them to her listing presentations.
+### How She Uses the App
+1. Photographs empty rooms immediately after a walkthrough
+2. Uploads each photo and selects "Modern Luxury" or "Scandinavian"
+3. Downloads the result and adds it to MLS listing alongside the original
+
+### Key Quote
+> "It used to take three days and $400 per room. Now I do it myself in 10 minutes before I leave the property."
+
+### Features Influenced
+- Furnish Room feature, simple 3-step flow, Firebase auto-connect, download

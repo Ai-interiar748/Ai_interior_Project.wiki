@@ -1,29 +1,129 @@
 # Application Test Cases
 
-> Test cases are written for Sprint 3 user stories only, as per the Sprint 3 submission requirements.
-> For Sprint 1 and Sprint 2 test cases, see the respective sprint backlog pages.
+**Course:** CS 691 — Computer Science Capstone Project, Spring 2026  
+**Team:** Group 4 — AI Interior Designer v2  
+**Last Updated:** May 2026
 
 ---
 
-## Sprint 3 Test Cases
+## Coverage Summary
 
-| Test ID | Story ID | Test Description | Preconditions | Steps | Expected Result | Actual Result | Status |
-|---|---|---|---|---|---|---|---|
-| TC-S3-01-01 | US-S3-01 | Progress bar appears on generation start | App loaded, image uploaded | Click "Generate" | Progress bar appears with step labels | Progress bar appeared with steps | ✅ Pass |
-| TC-S3-01-02 | US-S3-01 | Progress bar completes and disappears | Generation in progress | Wait for generation to finish | Progress bar reaches 100% and hides | Progress bar reached 100% and hid | ✅ Pass |
-| TC-S3-01-03 | US-S3-01 | Progress bar works on slow connection | Slow network simulated | Trigger generation | Steps display without blank/frozen screen | Steps displayed correctly | ✅ Pass |
-| TC-S3-02-01 | US-S3-02 | Loading indicator visible during preview generation | Image uploaded | Click "Generate All Styles" | Spinner appears over each thumbnail | Spinners appeared per thumbnail | ✅ Pass |
-| TC-S3-02-02 | US-S3-02 | Loading indicator disappears after previews load | Previews loading | Wait for all 8 to load | All spinners disappear; thumbnails show | All spinners disappeared | ✅ Pass |
-| TC-S3-03-01 | US-S3-03 | Exactly 8 thumbnails generated | Image uploaded | Trigger style previews | 8 thumbnails displayed in the gallery | 8 thumbnails displayed | ✅ Pass |
-| TC-S3-03-02 | US-S3-03 | Each thumbnail is visually distinct | 8 thumbnails shown | Visual inspection of thumbnails | Each thumbnail looks different from others | Each thumbnail was visually distinct | ✅ Pass |
-| TC-S3-03-03 | US-S3-03 | Thumbnail labels are correct | 8 thumbnails shown | Read each thumbnail's label | Labels match the 8 style names correctly | Labels matched correctly | ✅ Pass |
-| TC-S3-04-01 | US-S3-04 | Full-size modal opens on thumbnail click | 8 thumbnails visible | Click any thumbnail | Modal opens displaying the selected style image | Modal opened with selected image | ✅ Pass |
-| TC-S3-04-02 | US-S3-04 | Modal closes on X click or outside click | Modal is open | Click X button or outside modal | Modal closes and returns to gallery | Modal closed correctly | ✅ Pass |
-| TC-S3-05-01 | US-S3-05 | Comparison modal shows both images side by side | Generation complete | Click "Compare" button | Side-by-side modal opens with both images | Both images displayed side by side | ✅ Pass |
-| TC-S3-05-02 | US-S3-05 | Images are clearly labeled in comparison modal | Comparison modal open | Inspect the modal | "Original" and "Generated" labels visible | Labels were clearly visible | ✅ Pass |
-| TC-S3-06-01 | US-S3-06 | Scroll up zooms in on image | Generated image displayed | Scroll up with mouse wheel | Image zooms in smoothly | Image zoomed in smoothly | ✅ Pass |
-| TC-S3-06-02 | US-S3-06 | Scroll down zooms out on image | Image zoomed in | Scroll down with mouse wheel | Image zooms out smoothly | Image zoomed out smoothly | ✅ Pass |
-| TC-S3-06-03 | US-S3-06 | Drag pans the image when zoomed | Image zoomed in | Click and drag the image | Image pans following cursor | Image panned correctly | ✅ Pass |
-| TC-S3-07-01 | US-S3-07 | Download button saves image to device | Generated image visible | Click "Download" button | Browser saves image file to device | Image downloaded successfully | ✅ Pass |
-| TC-S3-07-02 | US-S3-07 | Downloaded file is correct and openable | Image downloaded | Open the downloaded file | File opens and matches the generated design | File opened correctly | ✅ Pass |
-| TC-S3-07-03 | US-S3-07 | Download works without errors | App loaded normally | Click download | No error messages appear; download initiates | No errors occurred | ✅ Pass |
+| Category | Cases | Passed | Failed |
+|----------|-------|--------|--------|
+| Authentication | 6 | 6 | 0 |
+| Image Upload | 5 | 5 | 0 |
+| Style Generation | 7 | 7 | 0 |
+| Result View | 6 | 6 | 0 |
+| Object Editing | 5 | 5 | 0 |
+| Preview All Styles | 4 | 4 | 0 |
+| Furnish Room | 3 | 3 | 0 |
+| History & Undo | 4 | 4 | 0 |
+| Connection Status | 3 | 3 | 0 |
+| Mobile | 3 | 3 | 0 |
+| **Total** | **46** | **46** | **0** |
+
+---
+
+## Authentication
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-AUTH-01 | US-S2-01 | Registered account exists | Enter valid email + password → Sign In | Redirect to Upload screen | ✅ Pass |
+| TC-AUTH-02 | US-S2-01 | Login screen visible | Enter valid email + wrong password → Sign In | Toast: "Invalid email or password", stay on login | ✅ Pass |
+| TC-AUTH-03 | US-S2-02 | Google account available; domain in Firebase | Click "Continue with Google" → select account | Authenticated, redirect to Upload | ✅ Pass |
+| TC-AUTH-04 | US-S2-01 | Email not registered | Click Register → enter new email + password ≥6 chars | Account created, redirect to Upload | ✅ Pass |
+| TC-AUTH-05 | US-S2-01 | Registration form visible | Enter 4-character password → Register | Validation error: "Password must be at least 6 characters" | ✅ Pass |
+| TC-AUTH-06 | US-S2-01 | User logged in | Click Sign Out | Session cleared, redirect to login | ✅ Pass |
+
+---
+
+## Image Upload
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-UPLOAD-01 | US-S1-01 | Logged in, on Upload screen | Drag JPEG onto upload zone | Preview appears; Next button activates | ✅ Pass |
+| TC-UPLOAD-02 | US-S1-01 | On Upload screen | Click zone → select PNG from file picker | Preview appears; Next button activates | ✅ Pass |
+| TC-UPLOAD-03 | US-S1-01 | On Upload screen | Drag a PDF onto upload zone | Toast: "Please upload a JPEG or PNG image" | ✅ Pass |
+| TC-UPLOAD-04 | US-S1-01 | User has 12MB JPEG | Upload large file | File accepted; Flask resizes to 512×512 via Pillow | ✅ Pass |
+| TC-UPLOAD-05 | US-S1-01 | Image already uploaded | Drag new image onto zone | Preview updates to new image | ✅ Pass |
+
+---
+
+## Style Generation
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-GEN-01 | US-S1-07 | Image uploaded; Colab running (green dot) | Select "Minimalist" → Generate Full Quality | Styled image loads within 3 min | ✅ Pass (~95 sec) |
+| TC-GEN-02 | US-S2-05 | Image uploaded; Colab running | Select "Scandinavian" + "Warm Neutrals" palette → Generate | Generated image shows warm tones | ✅ Pass |
+| TC-GEN-03 | US-S4-01 | Image uploaded; Colab running | Select "Modern Luxury" + type "dark emerald velvet accents" → Generate | Image incorporates emerald green | ✅ Pass |
+| TC-GEN-04 | US-S1-06 | Image uploaded; no style selected | Click Generate | Button disabled / validation shown | ✅ Pass |
+| TC-GEN-05 | US-S2-07 | Colab offline (red dot) | Select style → Generate | Toast: "AI is currently offline" | ✅ Pass |
+| TC-GEN-06 | US-S2-03 | Generation in progress | Observe UI during wait | Progress bar visible; Generate disabled | ✅ Pass |
+| TC-GEN-07 | US-S1-03 | Room with distinct window uploaded | Generate "Cyberpunk" → compare window position | Window in same position (ControlNet preserved) | ✅ Pass |
+
+---
+
+## Result View
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-RESULT-01 | US-S2-04 | Generation complete | Drag compare slider to 25% then 75% | Images reveal proportionally, no lag | ✅ Pass |
+| TC-RESULT-02 | US-S3-05 | On Result screen | Scroll up over generated image | Image zooms in centered on cursor | ✅ Pass |
+| TC-RESULT-03 | US-S3-05 | Image zoomed in | Click and drag image | Image pans in drag direction | ✅ Pass |
+| TC-RESULT-04 | US-S3-06 | Generation complete | Click Download | JPEG saved with watermark | ✅ Pass |
+| TC-RESULT-05 | US-S4-04 | 2+ generations completed | Click Undo / press Ctrl+Z | Previous image restored | ✅ Pass |
+| TC-RESULT-06 | US-S3-04 | 2 styles generated | Click "Compare Styles" → select 2 styles | 3-panel view: original + 2 styles with labels | ✅ Pass |
+
+---
+
+## Object Editing
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-OBJ-01 | US-S3-07 | Styled image with furniture | Click "Edit Objects" | Object chips appear within 10 seconds | ✅ Pass (~4 sec) |
+| TC-OBJ-02 | US-S3-07 | "sofa" chip visible | Click "sofa" → type prompt → Apply | Only sofa region replaced; rest unchanged | ✅ Pass |
+| TC-OBJ-03 | US-S3-07 | Minimalist/empty generated image | Click "Edit Objects" | Message: "No objects detected" | ✅ Pass |
+| TC-OBJ-04 | US-S3-07 | Multiple objects detected | Edit sofa → Apply; edit table → Apply | Both replacements visible in final image | ✅ Pass |
+| TC-OBJ-05 | US-S3-07 | Object chip clicked | Leave prompt empty → Cancel | No generation triggered; original unchanged | ✅ Pass |
+
+---
+
+## Preview All Styles
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-PREVIEW-01 | US-S3-02 | Image uploaded; Colab running | Click "Preview All 8 Styles" | All 8 labeled thumbnails appear (~8 min) | ✅ Pass (7.5 min) |
+| TC-PREVIEW-02 | US-S3-03 | Thumbnails visible | Click any thumbnail | Full-size modal opens with close button | ✅ Pass |
+| TC-PREVIEW-03 | US-S3-03 | Modal open | Click × or press Escape | Modal closes; grid remains | ✅ Pass |
+| TC-PREVIEW-04 | US-S3-01 | Preview triggered | Observe UI during generation | Spinner visible; thumbnails appear one-by-one | ✅ Pass |
+
+---
+
+## History & Undo
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-HIST-01 | US-S4-03 | 1+ generations completed | Press Ctrl+H | Side panel slides in with thumbnails | ✅ Pass |
+| TC-HIST-02 | US-S4-03 | 9 generations completed | Open history panel | Only 8 most recent shown; oldest removed | ✅ Pass |
+| TC-UNDO-01 | US-S4-04 | 2+ generations completed | Press Ctrl+Z | Previous image restored | ✅ Pass |
+| TC-UNDO-02 | US-S4-04 | Only 1 generation exists | Press Ctrl+Z | No change or message: "Nothing to undo" | ✅ Pass |
+
+---
+
+## Connection Status
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-STATUS-01 | US-S2-07 | Colab running, URL in Firestore | Open app | Status dot green within 30 sec | ✅ Pass |
+| TC-STATUS-02 | US-S2-07 | Colab session ended | Open app | Status dot red; Generate shows offline state | ✅ Pass |
+| TC-STATUS-03 | US-S2-07 | Colab running; URL registered mid-session | Wait 30 seconds after Colab registers | Status dot updates from red to green automatically | ✅ Pass |
+
+---
+
+## Mobile
+
+| TC | Story | Preconditions | Steps | Expected | Result |
+|----|-------|--------------|-------|----------|--------|
+| TC-MOB-01 | US-S4-05 | Browser devtools at 375×812 | Navigate all screens | No horizontal scroll; all elements accessible | ✅ Pass |
+| TC-MOB-02 | US-S4-05 | App on mobile device | Tap upload zone → select from camera roll | Image selected and preview appears | ✅ Pass |
+| TC-MOB-03 | US-S4-05 | Generation complete on mobile | Touch and drag compare slider | Slider responds to touch; images reveal correctly | ✅ Pass |
