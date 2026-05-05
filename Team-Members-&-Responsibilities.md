@@ -7,6 +7,31 @@
 
 ## Team Overview
 
+<table>
+  <tr>
+    <td align="center" width="200">
+      <img src="images/nirav.jpeg" width="120" height="120" style="border-radius:50%; object-fit:cover;" alt="Nirav Borda"/><br/>
+      <strong>Nirav Borda</strong><br/>
+      AI/ML Lead
+    </td>
+    <td align="center" width="200">
+      <img src="images/Purvam.jpeg" width="120" height="120" style="border-radius:50%; object-fit:cover;" alt="Purvam Patel"/><br/>
+      <strong>Purvam Patel</strong><br/>
+      Product Owner / PM
+    </td>
+    <td align="center" width="200">
+      <img src="images/prashant.jpeg" width="120" height="120" style="border-radius:50%; object-fit:cover;" alt="Prashant Mandaviya"/><br/>
+      <strong>Prashant Mandaviya</strong><br/>
+      Backend Lead
+    </td>
+    <td align="center" width="200">
+      <img src="images/jenil.jpeg" width="120" height="120" style="border-radius:50%; object-fit:cover;" alt="Jenil Sanchapara"/><br/>
+      <strong>Jenil Sanchapara</strong><br/>
+      Frontend Lead
+    </td>
+  </tr>
+</table>
+
 | Name | Role | Primary Focus |
 |------|------|--------------|
 | Nirav Borda | AI/ML Lead | Stable Diffusion, ControlNet, model optimization |
