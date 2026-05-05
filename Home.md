@@ -29,14 +29,14 @@ The AI pipeline runs on a free **Google Colab T4 GPU** and connects to the front
 | 📦 Final Deliverables | [[Final Application Artifacts]] |
 | 📋 CS691 Presentations | [[CS691 Spring 2023 Deliverables]] |
 | 🧑‍💼 Personas | [[Product Personas]] |
-| 📖 User Stories | [[User Stories – Full Product Backlog]] |
+| 📖 User Stories | [[User Stories – Full Product Backlog\|User Stories Full Product Backlog]] |
 | ✅ Acceptance Criteria | [[Acceptance Criteria]] |
 | 🧪 Test Cases | [[Application Test Cases]] |
 | 📉 Sprint 1 Burndown | [[Sprint 1 Completed Tasks]] |
 | 📉 Sprint 2 Burndown | [[Sprint 2 Burndown Chart and Completed Tasks]] |
 | 📉 Sprint 3 Burndown | [[Sprint 3 Burndown Chart and Completed Tasks]] |
 | 📉 Sprint 4 Burndown | [[Sprint 4 Burndown Chart and Completed Tasks]] |
-| 🚀 Deployment Manual | [[Deployment & Installation Manual]] |
+| 🚀 Deployment Manual | [[Deployment & Installation Manual\|Deployment and Installation Manual]] |
 
 ---
 
